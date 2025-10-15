@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Meeting Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <img src="mossy_creek_logo.svg" alt="Mossy Creek Wealth Health" class="logo">
+        
+        <form id="surveyForm">
+            <h1 class="title">Review Meeting Feedback</h1>
+            <p class="subtitle">How did it go?</p>
+            
+            <!-- Question 1 -->
+            <div class="question-block">
+                <h3 class="question-title">1. How valuable was your recent review meeting?</h3>
+                <p class="scale-labels">
+                    <span>1 = Not valuable at all</span>
+                    <span>10 = Extremely valuable</span>
+                </p>
+                <div class="options-two-rows">
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="1">1</button>
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="2">2</button>
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="3">3</button>
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="4">4</button>
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="5">5</button>
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="6">6</button>
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="7">7</button>
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="8">8</button>
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="9">9</button>
+                    <button type="button" class="option-button radio-button" data-question="q1" data-value="10">10</button>
+                </div>
+            </div>
+            
+            <!-- Question 2 -->
+            <div class="question-block">
+                <h3 class="question-title">2. How confident do you feel about your financial future after this review?</h3>
+                <p class="scale-labels">
+                    <span>1 = Not confident at all</span>
+                    <span>10 = Extremely confident</span>
+                </p>
+                <div class="options-two-rows">
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="1">1</button>
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="2">2</button>
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="3">3</button>
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="4">4</button>
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="5">5</button>
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="6">6</button>
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="7">7</button>
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="8">8</button>
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="9">9</button>
+                    <button type="button" class="option-button radio-button" data-question="q2" data-value="10">10</button>
+                </div>
+            </div>
+            
+            <!-- Question 3 -->
+            <div class="question-block">
+                <h3 class="question-title">3. How satisfied are you that we understand your financial priorities?</h3>
+                <p class="scale-labels">
+                    <span>1 = Not satisfied at all</span>
+                    <span>10 = Extremely satisfied</span>
+                </p>
+                <div class="options-two-rows">
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="1">1</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="2">2</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="3">3</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="4">4</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="5">5</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="6">6</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="7">7</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="8">8</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="9">9</button>
+                    <button type="button" class="option-button radio-button" data-question="q3" data-value="10">10</button>
+                </div>
+            </div>
+            
+            <!-- Question 4 -->
+            <div class="question-block">
+                <h3 class="question-title">4. Were there any topics you wanted to discuss that we didn't get to?</h3>
+                <div class="options-container">
+                    <button type="button" class="option-button radio-button" data-question="q4" data-value="Yes - Please contact me">Yes - Please contact me</button>
+                    <button type="button" class="option-button radio-button" data-question="q4" data-value="No - I'm good">No - I'm good</button>
+                </div>
+            </div>
+            
+            <!-- Question 5 -->
+            <div class="question-block">
+                <h3 class="question-title">5. (Optional) What's one thing we could do to make your next review even better?</h3>
+                <textarea class="text-input long-answer" placeholder="Your answer..." rows="6"></textarea>
+            </div>
+            
+            <!-- Submit Button -->
+            <button type="submit" class="submit-button">Submit</button>
+        </form>
+        
+        <!-- Thank You Page -->
+        <div id="thankYouPage" style="display: none;">
+            <h1 class="thank-you-title">Thanks for Your Feedback</h1>
+            <p class="thank-you-message">Thank you for sharing your feedback. We review every response carefully and use your input to make your future meetings even better.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
